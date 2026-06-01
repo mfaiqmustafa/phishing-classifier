@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data files (optional – you already committed cleaned_data.csv, but ignore raw data)
+data/SMSSpamCollection
+*.zip
+*.npz    # if you want to avoid committing large binary files
+*.pkl
+
+# Logs
+*.log
